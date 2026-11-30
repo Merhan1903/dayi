@@ -1,1 +1,3 @@
-# dayi
+geliştiriciler:
+süleyman
+erhan
